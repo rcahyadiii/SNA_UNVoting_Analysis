@@ -1,0 +1,13 @@
+{
+  "Jumlah Node": 194,
+  "Jumlah Edge": 4253,
+  "Density": 0.227178,
+  "Rata-rata Degree": 43.8454,
+  "Degree Maks": 92,
+  "Degree Min": 1,
+  "Jumlah Komponen": 1,
+  "Ukuran LCC (node)": 194,
+  "Diameter LCC": 7,
+  "Avg Path Length LCC": 2.6922,
+  "Avg Clustering Coefficient": 0.718
+}

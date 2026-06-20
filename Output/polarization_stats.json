@@ -1,0 +1,8 @@
+{
+  "Edge intra-komunitas": "3,458 (81.3%)",
+  "Edge inter-komunitas": "795 (18.7%)",
+  "Avg weight intra": "0.7881",
+  "Avg weight inter": "0.7592",
+  "Polarization Ratio": "0.9633",
+  "Interpretasi": "< 1 \u2192 terpolarisasi  |  \u2248 1 \u2192 tidak terpolarisasi"
+}
